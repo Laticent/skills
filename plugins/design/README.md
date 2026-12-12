@@ -53,7 +53,7 @@ keeps it beside `skills/` here.
 | `review-break-it` | Use after a component looks right with friendly content: feed it the worst real content (long words, empty values, huge numbers, many items, other scripts) and fix every way it breaks. |
 | `review-jank` | Use when anything on a screen should hold still but might move: anchors that drift as content grows, boxes that collide, content that crowds its frame, and text that re-flows when a font loads. |
 | `review-learn-taste` | Use when a person corrects your design, wording or process: turn the correction into a short written rule with its date and the person's words, so the same note never has to be given twice. |
-| `review-screen` | Use before calling any screen, slide, page or component done: look at it rendered at every size and mode you ship, score it on the 10/10 rubric, fix what falls short, and look again. |
+| `review-screen` | Use for visual QA before calling any screen, slide, PDF, page or component done: capture it at every size and mode, look, score on the 10/10 rubric, fix, and look again. |
 
 ## Web adapter
 
