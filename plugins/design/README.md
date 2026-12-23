@@ -41,7 +41,7 @@ keeps it beside `skills/` here.
 | `design-color` | Use when picking colors or checking contrast: the WCAG floors per token tier, paired inks on fills, categorical data colors in fill, mark and ink tiers, and color-blind-safe charts. |
 | `design-space` | Use when laying out anything on any medium: one 8-unit spacing scale, the container owns the space between its children, cards, alignment, and named depth planes instead of ad hoc stacking. |
 | `design-taste` | Use before designing or judging anything a person sees (a screen, a slide, a page, a print piece): the Laticent taste in rules, and the 10/10 bar a surface must clear before it ships. |
-| `design-tokens` | Use when setting up or extending a design system's tokens on any medium: role-based names, palette-blind components, light and dark as one token, paired inks, and color-vision palettes. |
+| `design-tokens` | Use when setting up or extending a design system's tokens on any medium: role-based names, palette-blind layouts, light and dark as one token, paired inks, and color-vision palettes. |
 | `design-type` | Use when choosing or checking type on any medium: twelve role-named sizes, their ratios to body on wide, square and narrow frames, and the step and measure numbers that keep a hierarchy readable. |
 | `design-voice` | Use when writing any words a person reads in a product or its docs: headings that state the claim, active voice with named actors, concrete nouns, plain short sentences, American spelling. |
 
@@ -50,17 +50,17 @@ keeps it beside `skills/` here.
 | Skill | Use when |
 |---|---|
 | `review-a11y` | Use when reviewing any surface for accessibility: contrast in both modes, color never the only signal, text alternatives, reading and focus order, keyboard paths, type size, zoom and motion. |
-| `review-break-it` | Use after a component looks right with friendly content: feed it the worst real content (long words, empty values, huge numbers, many items, other scripts) and fix every way it breaks. |
+| `review-break-it` | Use after a layout looks right with friendly content: feed it the worst real content (long words, empty values, huge numbers, many items, other scripts) and fix every way it breaks. |
 | `review-jank` | Use when anything on a screen should hold still but might move: anchors that drift as content grows, boxes that collide, content that crowds its frame, and text that re-flows when a font loads. |
 | `review-learn-taste` | Use when a person corrects your design, wording or process: turn the correction into a short written rule with its date and the person's words, so the same note never has to be given twice. |
-| `review-screen` | Use for visual QA before calling any screen, slide, PDF, page or component done: capture it at every size and mode, look, score on the 10/10 rubric, fix, and look again. |
+| `review-screen` | Use for visual QA before calling any screen, slide, PDF, page or layout done: capture it at every size and mode, look, score on the 10/10 rubric, fix, and look again. |
 
 ## Web adapter
 
 | Skill | Use when |
 |---|---|
 | `web-layout` | Use when laying out a web app: rem spacing tokens, padding and gap instead of margin, container queries, reflow at 320px and 200% zoom, 44px touch targets, and named z-index planes. |
-| `web-tokens` | Use when putting design tokens into a web app: CSS custom properties, light and dark with color-scheme and light-dark(), the starter tokens.css, and no color literals in components. |
+| `web-tokens` | Use when putting design tokens into a web app: CSS custom properties, light and dark with color-scheme and light-dark(), the starter tokens.css, and no color literals in layouts. |
 | `web-type` | Use when setting type in a web app: the twelve roles as rem and clamp() tokens, why body stays 1rem, fluid display sizes that still scale with browser zoom and the user's text size, and measure in ch. |
 
 ## License
