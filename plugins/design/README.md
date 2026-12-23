@@ -6,7 +6,7 @@ adapter that says how the system maps onto it.
 - **Core** (`design-*`): taste, token roles, type, color, space and depth, voice. True on any medium.
 - **Review** (`review-*`): the loops that hold a surface to the bar. Any medium.
 - **Web adapter** (`web-*`): the core translated for a web app: rem and `clamp()` type, rem space,
-  CSS custom properties, `light-dark()`, z-index planes, zoom and reflow. Plus `tokens.css`.
+  CSS custom properties, `light-dark()`, z-index planes, zoom and reflow, and how chrome moves. Plus `tokens.css`.
 - **Slides adapter:** Lattice itself. Its deck skills ship in the AI kit,
   [Laticent/kits](https://github.com/Laticent/kits) under `ai/`.
 - **Print adapter:** not built yet.
@@ -60,6 +60,7 @@ keeps it beside `skills/` here.
 | Skill | Use when |
 |---|---|
 | `web-layout` | Use when laying out a web app: rem spacing tokens, padding and gap instead of margin, container queries, reflow at 320px and 200% zoom, 44px touch targets, and named z-index planes. |
+| `web-motion` | Use when UI chrome moves on the web: sheets, dialogs, menus, toasts, hover and press. Whether it should move at all, the motion tokens, ease-out timing, transform and opacity only, reduced motion. |
 | `web-tokens` | Use when putting design tokens into a web app: CSS custom properties, light and dark with color-scheme and light-dark(), the starter tokens.css, and no color literals in layouts. |
 | `web-type` | Use when setting type in a web app: the twelve roles as rem and clamp() tokens, why body stays 1rem, fluid display sizes that still scale with browser zoom and the user's text size, and measure in ch. |
 
