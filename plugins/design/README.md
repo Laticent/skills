@@ -40,6 +40,7 @@ keeps it beside `skills/` here.
 |---|---|
 | `design-color` | Use when picking colors or checking contrast: the WCAG floors per token tier, paired inks on fills, categorical data colors in fill, mark and ink tiers, and color-blind-safe charts. |
 | `design-space` | Use when laying out anything on any medium: one 8-unit spacing scale, the container owns the space between its children, cards, alignment, and named depth planes instead of ad hoc stacking. |
+| `design-style` | Use when deciding which words take capitals (title case or sentence case) in buttons, menus, labels, titles and headings. Only capitals: for what the words say, use design-voice. |
 | `design-taste` | Use before designing or judging anything a person sees (a screen, a slide, a page, a print piece): the Laticent taste in rules, and the 10/10 bar a surface must clear before it ships. |
 | `design-tokens` | Use when setting up or extending a design system's tokens on any medium: role-based names, palette-blind layouts, light and dark as one token, paired inks, and color-vision palettes. |
 | `design-type` | Use when choosing or checking type on any medium: twelve role-named sizes, their ratios to body on wide, square and narrow frames, and the step and measure numbers that keep a hierarchy readable. |
