@@ -1,13 +1,13 @@
 # Laticent design kit
 
-Lattice's design system as Claude Code skills. The system is medium-neutral; each medium gets an
+Feybon's design system as Claude Code skills. The system is medium-neutral; each medium gets an
 adapter that says how the system maps onto it.
 
 - **Core** (`design-*`): taste, token roles, type, color, space and depth, voice. True on any medium.
 - **Review** (`review-*`): the loops that hold a surface to the bar. Any medium.
 - **Web adapter** (`web-*`): the core translated for a web app: rem and `clamp()` type, rem space,
   CSS custom properties, `light-dark()`, z-index planes, zoom and reflow, and how chrome moves. Plus `tokens.css`.
-- **Slides adapter:** Lattice itself. Its deck skills ship in the AI kit,
+- **Slides adapter:** Feybon itself. Its deck skills ship in the AI kit,
   [Laticent/kits](https://github.com/Laticent/kits) under `ai/`.
 - **Print adapter:** not built yet.
 
@@ -17,7 +17,7 @@ costs about 100 tokens a skill until one is used.
 ## Install
 
 As a Claude Code plugin, from the `laticent` marketplace in
-[Laticent/skills](https://github.com/Laticent/skills) (it publishes from Lattice's `main`):
+[Laticent/skills](https://github.com/Laticent/skills) (it publishes from Feybon's `main`):
 
 ```text
 /plugin marketplace add Laticent/skills
@@ -67,5 +67,5 @@ keeps it beside `skills/` here.
 
 ## License
 
-Apache-2.0: see `LICENSE` and `NOTICE`. Generated from the Lattice repository by
+Apache-2.0: see `LICENSE` and `NOTICE`. Generated from the Feybon repository by
 `tools/build-design-kit.mjs`; edit the sources there, not these files.

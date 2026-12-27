@@ -12,4 +12,4 @@ Claude Code plugins from Laticent. Add the marketplace once, then install a plug
 | [`design`](./plugins/design) | A design system as Claude Code skills: medium-neutral taste, tokens, type, color, space and voice, review loops that hold a surface to 10/10, and a web adapter. Ships a starter `tokens.css`. | Apache-2.0 |
 
 Each plugin folder carries its own license files. Changes land in
-[Laticent/lattice](https://github.com/Laticent/lattice); this repository is published from there.
+[Laticent/feybon](https://github.com/Laticent/feybon); this repository is published from there.
